@@ -1,0 +1,23 @@
+# Local-first ARA 2807 Archivist workspace
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+coverage/
+dist/
+build/
+.cache/
+.tmp/
+*.tmp
+*.swp
+*~
+.idea/
+.vscode/
+# Cataloguing notes, exports and restricted data
+notes/
+exports/
+restricted/
+*.local.md
